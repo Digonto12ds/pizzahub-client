@@ -98,7 +98,7 @@ export default function SignInPage() {
     try {
       await authClient.signIn.social({
         provider: "google",
-        callbackURL: "/auth-redirect",
+        callbackURL: "/customer-dashboard",
       })
     } catch {
       setError("Google login failed. Please try again.")
